@@ -58,3 +58,7 @@ Mathieu souhaite une animation orbitale toujours active, sans bouton. Les étoil
 ## Sélection des dépôts
 
 Présenter les projets publics ayant un objectif et un contenu vérifiables. Ne pas ajouter de fiche pour un dépôt vide. À la dernière revue, `d-clic` était vide et reste hors de la vitrine ; réévaluer lorsqu’il contient une présentation et du contenu. Le dépôt de la vitrine ne s’ajoute pas à sa propre liste de projets. L’index d’accueil doit être généré depuis la même liste que les fiches.
+
+## Dernière revue éditoriale — 2 décembre 2026
+
+Les cinq projets affichés ont été revus à partir de leurs README : Calque, CoachOS, Les Royaumes de l’Éclipse, Processarium et AI Learning Path. La nouvelle entrée du jeu est « Le Passage des noms » ; ne pas lui attribuer les trois chapitres de l’ancienne campagne gelée. Le lien anglais de Processarium doit sélectionner `?lang=en`. `Jarvis_assistant` est un fork d’OpenJarvis ; ne pas le présenter comme une création originale de Mathieu sans travail spécifique vérifié et attribution claire au projet d’origine. `d-clic` demeure vide lors de cette revue.

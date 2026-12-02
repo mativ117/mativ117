@@ -70,3 +70,11 @@ Orbital particles and gentle planet motion run automatically in CSS, without a t
 ### Repository review — 2026-11-17
 
 AI Learning Path (`ia_learning`) is included in French and English with an original circuit/learning-path illustration. Status: `ready` (Prêt à utiliser / Ready to use), based on the published training journey and documented checks of its main activities. The live site returned HTTP 200 during verification. The French link selects `?lang=fr`, and English opens the default language. `d-clic` was inspected but is empty, so no placeholder project is shown. The site now has five project cards; its homepage index is generated from the same project list. Browser checks confirmed both languages at 375 and 1440 px, loaded illustrations, five status badges, direct application links followed by GitHub links, no overflow, and preserved always-on orbital animation.
+
+### Editorial review — 2026-12-02
+
+All five featured projects were compared with their current public READMEs. Calque's description now includes document photos and reusable paragraphs/visuals; CoachOS describes play resumption, tutorial and PDF/image export; Processarium describes eight scenarios over four levels and opens the English application from the English showcase. Les Royaumes de l’Éclipse now links to the new independent sequence “Le Passage des noms”, with copy that distinguishes it from the frozen previous campaign. AI Learning Path remains aligned with its current training journey. All changes are mirrored in French and English; existing status codes are retained.
+
+No new original project was added: `d-clic` is still empty and `Jarvis_assistant` is a fork of OpenJarvis without a separate personal adaptation established in this review. The review does not publish private repository details. Processarium's French and English README introductions were also aligned with its AI workflow purpose. GitHub About fields were not modified because the connected tools do not expose that operation.
+
+Validation: French/English at 375 and 1440 px, five project cards and status badges, ten application/source action links, correct new game destination, no horizontal overflow and preserved always-on orbital motion. The seven distinct application URLs (including language variants) returned HTTP 200 in a browser.

@@ -1,31 +1,32 @@
 {
   "calque": {
     "category": "Tool · PDF → Word",
-    "description": "Turn PDFs and scans into Word documents, simply and privately. Get editable text and review the result page by page.",
+    "description": "Turn PDFs, scans, and document photos into Word files, simply and privately. Recover editable text, reusable paragraphs and visuals, then review the result page by page.",
     "alt": "Illustration: a PDF page becomes a Word document, connected by an arrow.",
     "caption": "From the source document to text you can work with.",
     "primaryLabel": "Use Calque"
   },
   "coachos": {
     "category": "Basketball · Playbook",
-    "description": "Help design and communicate basketball plays: draw movements, organise a playbook, and present the game through animation. A personal tool for preparing sessions and sharing intentions with the team.",
+    "description": "Draw basketball plays, animate movements, and share your intentions with the team. A personal space to prepare sessions, pick up your plays, and export them as PDFs or images, with a tutorial to get started on the court.",
     "alt": "Illustrative basketball half-court diagram: a centred hoop, key, three-point line, and three numbered players.",
     "caption": "Concept illustration · a play brought into motion.",
     "primaryLabel": "Open CoachOS"
   },
   "eclipse": {
     "category": "Game · 3D exploration",
-    "description": "A 3D fantasy action adventure to explore in your browser on desktop and mobile. Discover three chapters of combat and puzzles, with multiple heroes and choices along the way. The release candidate is still being validated.",
+    "description": "A fantasy action adventure where combat and choices reshape the path. Discover “Le Passage des noms”, the first sequence of a new direction; the previous campaign remains playable separately.",
     "alt": "Mood illustration: a traveller follows a path towards an ancient gateway beneath an eclipse.",
     "caption": "An interpretation of the world · illustration, not a game screenshot.",
-    "primaryLabel": "Play the adventure"
+    "primaryLabel": "Explore the new sequence"
   },
   "processarium": {
     "category": "AI · Learning workshop",
-    "description": "A small animated world for understanding AI workflows: roles, handoffs, parallel tasks, and human review. Explore step-by-step scenarios to see how these elements fit together in a project.",
+    "description": "A small animated world for understanding AI workflows: roles, handoffs, parallel tasks, and human decisions. Explore eight scenarios across four levels, from simple handoffs to coordinating multiple agents and tools, in an educational demonstration.",
     "primaryLabel": "Explore the workshop",
     "alt": "Illustration of a miniature workshop: three workstations connected by paths, with characters and a review checkpoint.",
-    "caption": "Concept illustration · understanding AI workflows."
+    "caption": "Concept illustration · understanding AI workflows.",
+    "demo": "https://mativ117.github.io/processarium_ia/?lang=en"
   },
   "ai-learning": {
     "category": "AI · Interactive learning",
