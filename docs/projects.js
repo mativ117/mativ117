@@ -2,6 +2,7 @@
 window.projects = [
   {
     "id": "calque",
+    "intent": "Convertir un document",
     "name": "Calque",
     "category": "Outil · PDF → Word",
     "status": "building",
@@ -14,6 +15,7 @@ window.projects = [
   },
   {
     "id": "coachos",
+    "intent": "Dessiner un système",
     "name": "CoachOS",
     "category": "Basket · Tableau tactique",
     "status": "building",
@@ -26,6 +28,7 @@ window.projects = [
   },
   {
     "id": "eclipse",
+    "intent": "Explorer une aventure",
     "name": "Les Royaumes de l’Éclipse",
     "category": "Jeu · Exploration en 3D",
     "status": "try",
@@ -38,6 +41,7 @@ window.projects = [
   },
   {
     "id": "processarium",
+    "intent": "Comprendre les processus IA",
     "name": "Processarium",
     "category": "IA · Atelier pédagogique",
     "status": "try",
@@ -50,6 +54,7 @@ window.projects = [
   },
   {
     "id": "ai-learning",
+    "intent": "Apprendre par la pratique",
     "name": "AI Learning Path",
     "category": "IA · Formation interactive",
     "status": "ready",
@@ -61,3 +66,4 @@ window.projects = [
     "caption": "Illustration de principe · apprendre l’IA par la pratique."
   }
 ];
+

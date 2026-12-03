@@ -1,0 +1,5 @@
+Fonts served locally; obtained from Google Fonts on 2026-12-03.
+DM Sans variable 400-700, latin; Manrope variable 400-800, latin; Instrument Serif italic 400, latin.
+All are distributed under their accompanying SIL Open Font License 1.1 texts.
+Original upstream distributions: https://github.com/google/fonts/tree/main/ofl/dmsans ; https://github.com/google/fonts/tree/main/ofl/manrope ; https://github.com/google/fonts/tree/main/ofl/instrumentserif .
+The running website makes no request to Google Fonts.

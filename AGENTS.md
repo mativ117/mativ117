@@ -11,7 +11,7 @@
 
 ## Présentation personnelle
 
-La section « Un terrain d’expérimentation » / « A space to experiment » présente la démarche : tester des idées, apprendre en construisant et affiner les projets. Ne pas remettre de liste de centres d’intérêt ni de détails biographiques. L’univers personnel reste suggéré par l’esthétique. Cette préférence remplace l’ancienne présentation des intérêts (basket, F1, musique, science-fiction).
+La section « Un terrain d’expérimentation » / « A space to experiment » présente la démarche : tester des idées, apprendre en construisant et affiner les projets. Ne pas remettre de liste de centres d’intérêt ni de détails biographiques. L’univers personnel reste suggéré par l’esthétique. Ne pas réintroduire d’anciennes informations personnelles dans les pages ni les notes publiques de maintenance.
 
 ## Direction artistique
 
@@ -62,3 +62,9 @@ Présenter les projets publics ayant un objectif et un contenu vérifiables. Ne 
 ## Dernière revue éditoriale — 2 décembre 2026
 
 Les cinq projets affichés ont été revus à partir de leurs README : Calque, CoachOS, Les Royaumes de l’Éclipse, Processarium et AI Learning Path. La nouvelle entrée du jeu est « Le Passage des noms » ; ne pas lui attribuer les trois chapitres de l’ancienne campagne gelée. Le lien anglais de Processarium doit sélectionner `?lang=en`. `Jarvis_assistant` est un fork d’OpenJarvis ; ne pas le présenter comme une création originale de Mathieu sans travail spécifique vérifié et attribution claire au projet d’origine. `d-clic` demeure vide lors de cette revue.
+
+## Expérience et ressources locales — décembre 2026
+
+Préserver un accueil court et les raccourcis d’usage (`intent` en français et anglais), la navigation clavier et les cibles tactiles. Les illustrations doivent rester entières (`object-fit: contain`), notamment le demi-terrain CoachOS. Le script local `docs/experience.js` améliore la progression et le repère du projet courant sans réseau ni stockage ; l’ensemble du contenu doit rester lisible sans JavaScript. Le décor reste animé quand il est visible et peut être mis en pause hors écran ou dans un onglet masqué.
+
+Servir les polices et ressources localement avec leurs licences, garder la CSP et `no-referrer`. Ne jamais publier de fichier d’environnement, de clé ni de donnée issue d’un dépôt privé. Exécuter `node build.cjs`, `node tests/project-safety.cjs` et `node scripts/check-public.cjs` avant publication. Le validateur refuse les identifiants dangereux et les destinations non prévues ; ajouter délibérément une nouvelle destination si un projet change réellement d’hébergement. Ne pas réintroduire d’analytics sans une configuration demandée et fournie par le propriétaire.
