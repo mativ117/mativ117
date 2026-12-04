@@ -68,3 +68,7 @@ Les cinq projets affichés ont été revus à partir de leurs README : Calque, C
 Préserver un accueil court et les raccourcis d’usage (`intent` en français et anglais), la navigation clavier et les cibles tactiles. Les illustrations doivent rester entières (`object-fit: contain`), notamment le demi-terrain CoachOS. Le script local `docs/experience.js` améliore la progression et le repère du projet courant sans réseau ni stockage ; l’ensemble du contenu doit rester lisible sans JavaScript. Le décor reste animé quand il est visible et peut être mis en pause hors écran ou dans un onglet masqué.
 
 Servir les polices et ressources localement avec leurs licences, garder la CSP et `no-referrer`. Ne jamais publier de fichier d’environnement, de clé ni de donnée issue d’un dépôt privé. Exécuter `node build.cjs`, `node tests/project-safety.cjs` et `node scripts/check-public.cjs` avant publication. Le validateur refuse les identifiants dangereux et les destinations non prévues ; ajouter délibérément une nouvelle destination si un projet change réellement d’hébergement. Ne pas réintroduire d’analytics sans une configuration demandée et fournie par le propriétaire.
+
+## Découpage retenu — décembre 2026
+
+Mathieu préfère l’accueil avec le slogan à gauche et le décor orbital à droite, puis Calque en fiche large et les autres projets en deux colonnes. Sur mobile, conserver une seule colonne. Prendre ce découpage comme base des prochaines améliorations visuelles et préserver les protections et ressources locales.
