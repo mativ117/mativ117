@@ -14,7 +14,7 @@ Le site garde le lien de l’application avant le lien GitHub. Les illustrations
 
 ## Expérience de visite
 
-Accueil plus court, navigation fixe et raccourcis décrivant l’usage de chaque projet. Sur ordinateur, une fiche principale précède une galerie compacte ; sur mobile, la lecture revient à une colonne. Les illustrations restent entières, sans recadrage des schémas. Le contenu, les liens et les statuts fonctionnent sans JavaScript.
+Accueil centré sur une scène orbitale animée, navigation fixe et raccourcis décrivant l’usage de chaque projet. La galerie sans encadrements présente trois projets puis deux sur grand écran, passe à deux colonnes sur tablette et à une sur mobile. Les illustrations restent entières, sans recadrage des schémas. Le contenu, les liens et les statuts fonctionnent sans JavaScript.
 
 `docs/experience.js` ajoute seulement la progression de lecture, le repère du projet courant et la pause du décor hors écran ou dans un onglet masqué. Aucun stockage, compte, formulaire, appel réseau ni suivi de visite n’est ajouté. L’animation orbitale reste active lorsqu’elle est visible, selon la préférence exprimée par le propriétaire.
 
