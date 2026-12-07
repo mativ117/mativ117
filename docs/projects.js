@@ -32,10 +32,10 @@ window.projects = [
     "name": "Les Royaumes de l’Éclipse",
     "category": "Jeu · Exploration en 3D",
     "status": "try",
-    "description": "Une aventure d’action fantastique où les combats et les choix transforment le chemin. Découvrez « Le Passage des noms », une première séquence de refonte ; la campagne précédente reste jouable séparément.",
+    "description": "Une aventure d’action fantastique où les combats et les choix transforment le chemin. Dans « Le Passage des noms », aidez Iria à libérer le nom de sa sœur, lié à une porte de pierre ; la campagne précédente reste jouable séparément.",
     "source": "https://github.com/mativ117/royaumes-eclipse",
-    "demo": "https://mativ117.github.io/royaumes-eclipse/docs/passage-des-noms/?v=2.0-sequence-1",
-    "primaryLabel": "Découvrir la nouvelle séquence",
+    "demo": "https://mativ117.github.io/royaumes-eclipse/docs/passage-des-noms/?v=2.0-sequence-6",
+    "primaryLabel": "Jouer au Passage des noms",
     "alt": "Illustration d’ambiance : un voyageur suit un sentier vers une porte ancienne, sous une éclipse.",
     "caption": "Interprétation de l’univers · illustration, pas une capture du jeu."
   },

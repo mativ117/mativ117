@@ -5,10 +5,13 @@ with sync_playwright() as p:
  for route in ['','en/']:
   page=b.new_page(viewport={'width':1440,'height':1000})
   requests=[];errors=[];page.on('request',lambda r:requests.append(r.url));page.on('pageerror',lambda e:errors.append(str(e)));page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
-  response=page.goto('https://mativ117.github.io/mativ117/'+route+'?v=layout-restored-20261204',wait_until='networkidle',timeout=45000)
+  response=page.goto('https://mativ117.github.io/mativ117/'+route+'?v=weekly-20261207',wait_until='networkidle',timeout=45000)
   assert response.status==200
   assert page.locator('script[src*="experience.js"]').count()==1
   assert page.locator('article.project').count()==5
+  assert page.locator('#eclipse .project-primary').get_attribute('href').endswith('?v=2.0-sequence-6')
+  assert 'Iria' in page.locator('#eclipse .description').inner_text()
+  assert page.locator('.status-row').count()==5
   assert page.locator('.project-index .index-copy').count()==5
   assert page.locator('link[href*="style.css?v=layout-restored-20261204"]').count()==1
   assert page.locator('.hero h1 br').count()==2

@@ -59,9 +59,11 @@ Mathieu souhaite une animation orbitale toujours active, sans bouton. Les étoil
 
 Présenter les projets publics ayant un objectif et un contenu vérifiables. Ne pas ajouter de fiche pour un dépôt vide. À la dernière revue, `d-clic` était vide et reste hors de la vitrine ; réévaluer lorsqu’il contient une présentation et du contenu. Le dépôt de la vitrine ne s’ajoute pas à sa propre liste de projets. L’index d’accueil doit être généré depuis la même liste que les fiches.
 
-## Dernière revue éditoriale — 2 décembre 2026
+## Dernière revue éditoriale — 7 décembre 2026
 
-Les cinq projets affichés ont été revus à partir de leurs README : Calque, CoachOS, Les Royaumes de l’Éclipse, Processarium et AI Learning Path. La nouvelle entrée du jeu est « Le Passage des noms » ; ne pas lui attribuer les trois chapitres de l’ancienne campagne gelée. Le lien anglais de Processarium doit sélectionner `?lang=en`. `Jarvis_assistant` est un fork d’OpenJarvis ; ne pas le présenter comme une création originale de Mathieu sans travail spécifique vérifié et attribution claire au projet d’origine. `d-clic` demeure vide lors de cette revue.
+Les cinq projets affichés ont été revus à partir de leurs README, des documents de conception pertinents et des livraisons publiques : Calque, CoachOS, Les Royaumes de l’Éclipse, Processarium et AI Learning Path. « Le Passage des noms » dispose maintenant d’une ouverture jouable publiée en sixième séquence ; le lien vérifié sélectionne `?v=2.0-sequence-6`. La fiche décrit l’aventure d’Iria et distingue toujours la campagne précédente, jouable séparément ; ne pas attribuer à cette refonte les trois chapitres de l’ancienne campagne. Les statuts des cinq projets restent inchangés, faute de preuve justifiant une promotion. Le lien anglais de Processarium doit sélectionner `?lang=en`. `Jarvis_assistant` est issu d’OpenJarvis ; ne pas le présenter comme une création originale de Mathieu sans travail spécifique vérifié et attribution claire au projet d’origine.
+
+La recherche publique incluant les forks retrouve huit dépôts. `RTS-AAA` est vide et reste hors de la vitrine. `Jarvis_assistant` conserve le README et les liens d’OpenJarvis, sans réalisation personnelle identifiable : exclusion maintenue. La vitrine ne s’ajoute pas à elle-même. Les champs About de Processarium et AI Learning Path sont vides et celui de Calque décrit encore d’anciens choix de conversion ; les README actuels sont cohérents, mais l’outil connecté ne permet pas d’écrire ces champs About.
 
 ## Expérience et ressources locales — décembre 2026
 
@@ -72,3 +74,4 @@ Servir les polices et ressources localement avec leurs licences, garder la CSP e
 ## Découpage retenu — décembre 2026
 
 Mathieu préfère l’accueil avec le slogan à gauche et le décor orbital à droite, puis Calque en fiche large et les autres projets en deux colonnes. Sur mobile, conserver une seule colonne. Prendre ce découpage comme base des prochaines améliorations visuelles et préserver les protections et ressources locales.
+
